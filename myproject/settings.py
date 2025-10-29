@@ -79,7 +79,7 @@ DATABASES = {
         'ENGINE': 'mssql',
         'NAME': 'Django_db_1',          # Replace with your database name
         'USER': 'jobayer',            # SQL Server username
-        'PASSWORD': '12345',        # SQL Server password
+        'PASSWORD': '123',        # SQL Server password
         'HOST': 'localhost',                  # or your server name/IP
         #'PORT': '1433',                       # default SQL Server port
         'OPTIONS': {
